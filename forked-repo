@@ -1,0 +1,5 @@
+curl.exe -s https://api.github.com/repos/Salman_088/mcino-Introduction-to-Git-and-GitHub | Select-String '"full_name"|"fork"'
+
+"full_name": "",
+"fork": ,
+"parent.full_name": ""
